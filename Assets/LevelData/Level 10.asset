@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 800bee69974e44447ae26bb70eee73f8, type: 3}
+  m_Name: Level 10
+  m_EditorClassIdentifier: 
+  levelPrefab: {fileID: 1039718012892192073, guid: 5f28fab9a6b68354cb1e6de4f76fb1c0,
+    type: 3}
+  pressLimit: 18
